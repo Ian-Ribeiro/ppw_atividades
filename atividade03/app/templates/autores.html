@@ -1,0 +1,34 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Autores</title>
+    <link rel="stylesheet" href="{% static 'style/style.css' %}">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="{% url 'index-page' %}">Home</a></li>
+        <li><a href="{% url 'livros' %}">Livros</a></li>
+        <li><a href="{% url 'autores' %}">Autores</a></li>
+        <li><a href="{% url 'editoras' %}">Editoras</a></li>
+    </ul>
+</nav>
+
+<h1>Autores</h1>
+
+<form id="form-autor">
+    <input type="text" id="nome" placeholder="Nome do autor" required>
+    <input type="text" id="nacionalidade" placeholder="Nacionalidade" required>
+    <input type="number" id="ano_nascimento" placeholder="Ano de nascimento" required>
+    <button type="submit">Salvar</button>
+</form>
+
+<ul id="lista-autores"></ul>
+
+<script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

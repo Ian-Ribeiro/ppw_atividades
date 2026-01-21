@@ -1,0 +1,47 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Inicial</title>
+    <link rel="stylesheet" href="{% static 'style/style.css' %}">
+</head>
+<body>
+
+<h1>Bem-vindo à Biblioteca</h1>
+
+<!-- Menu de navegação -->
+<nav>
+    <ul>
+        <li><a href="{% url 'livros' %}">Livros</a></li>
+        <li><a href="{% url 'autores' %}">Autores</a></li>
+        <li><a href="{% url 'editoras' %}">Editoras</a></li>
+    </ul>
+</nav>
+
+<!-- Listas resumidas -->
+<section>
+    <h2>Livros</h2>
+    <ul id="lista-livros">
+        <!-- Exemplo de placeholder -->
+        <li>O Senhor dos Anéis - J.R.R. Tolkien</li>
+        <li>Dom Casmurro - Machado de Assis</li>
+    </ul>
+
+    <h2>Autores</h2>
+    <ul id="lista-autores">
+        <li>J.R.R. Tolkien</li>
+        <li>Machado de Assis</li>
+    </ul>
+
+    <h2>Editoras</h2>
+    <ul id="lista-editoras">
+        <li>Companhia das Letras</li>
+        <li>Editora Moderna</li>
+    </ul>
+</section>
+
+<script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
